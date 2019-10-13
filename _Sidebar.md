@@ -1,0 +1,1 @@
+- [Docs: v1.x](https://github.com/wrapblogger/bloggerpack/wiki/Docs:-v1.x)
